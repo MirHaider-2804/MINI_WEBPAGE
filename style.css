@@ -1,0 +1,98 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+
+.color-row {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 30px;
+}
+
+.box {
+    width: 100px;
+    height: 100px;
+}
+
+
+.color-name {
+    background-color: red;
+}
+
+.hex {
+    background-color: #00ff00;
+}
+
+.short-hex {
+    background-color: #f0f;
+}
+
+.rgb {
+    background-color: rgb(255, 255, 0);
+}
+
+.hsl {
+    background-color: hsl(200, 60%, 50%);
+}
+
+
+.banner {
+    height: 250px;
+    width: 100%;
+    background-image: url("https://images.unsplash.com/photo-1503264116251-35a269479413");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: white;
+    font-size: 36px;
+    text-shadow: 2px 2px 5px black;
+}
+
+
+.card-container {
+    display: flex;
+    justify-content: center;
+    padding: 50px;
+}
+
+.profile-card {
+    width: 350px;
+    height: 350px;
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    border: 2px solid rgba(255, 255, 255, 0.5);
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    padding: 30px;
+    color: hsl(0, 0%, 95%);
+}
+
+.profile-card h2 {
+    margin-top: 40px;
+}
+
+.profile-card p {
+    margin: 15px 0 30px;
+}
+
+.profile-card button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    cursor: pointer;
+    color: white;
+    background: radial-gradient(circle, #ff9a9e, #fad0c4);
+}
+
+.profile-card button:hover {
+    opacity: 0.9;
+}
